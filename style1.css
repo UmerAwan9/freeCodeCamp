@@ -1,0 +1,155 @@
+.fcc{
+    background-color: black;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    height: 40px;
+    border-radius: 12px 0px 0px;
+}
+
+.container{
+    margin: 0;
+    padding: 0;
+    background-color: #d4d0d0;
+    font-family: sans-serif;
+}
+
+.fcc p{
+    margin-top: 8px;
+    font-size: 24px;
+    font-family: 'Inter', sans-serif;
+}
+
+.form{
+    border: 3px solid;
+    background-color: white;
+    margin-top: 50px;
+    margin-left: 445px;
+    height: 650px;
+    width: 370px;
+}
+
+.fire{
+    padding-left: 165px;
+    font-size: 25px;
+}
+
+.text{
+    font-size: 23px;
+    display: flex;
+    justify-content: center;    
+}
+
+.text1{
+    font-size: 23px;
+    display: flex;
+    line-height: 0;
+    justify-content: center;
+}
+
+.google{
+    border: 2px solid;
+    width: 82%;
+    border-color: rgb(196, 195, 195);
+    padding: 10px;
+    align-items: start;
+    margin: 0px 35px;
+    display: inline-flex;
+    gap: 12px;
+    font-size: 18px;
+    background: white;
+    margin-top: 50px;
+    margin: 8px 0;   
+    padding: 12px;
+    margin-left: 35px;
+    cursor: pointer;
+}
+
+.google:hover{
+    background: rgb(237, 235, 235);
+}
+
+.divider{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    padding-left: 34px;
+    padding-right: 34px;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid black;
+}
+
+.divider span{
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.input-box{
+    position: relative;
+    width: 400px;
+    margin: 40px 0;
+    margin-left: 32px;
+}
+
+.input-box input{
+    width: 67%;
+    padding: 16px;
+    font-size: 16px;
+    border: 2px solid black;   /* initial black */
+    outline: none;
+    background: transparent;
+    
+    color: black;              /* text black */
+}
+
+.input-box label{
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: black;              /* initial black */
+    background: white;
+    padding: 0 8px;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 2;
+}
+
+/* Floating + Blue on focus */
+.input-box input:focus{
+    border-color: #5a5afc;     /* blue border */
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label{
+    top: 0px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #5a5afc;            /* blue label */
+}
+
+.Continue-Button{
+    background-color: #f1be32;
+    border: none;
+    justify-content: center;
+    padding: 12px 64px;
+    font-size: 20px;
+    margin-left: 34px;
+    cursor: pointer;
+}
+
+.Continue-Button:hover{
+    background-color: #e3b841;
+}
+
+.signup{
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+}
